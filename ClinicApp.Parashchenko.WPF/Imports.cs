@@ -1,0 +1,11 @@
+﻿global using System.Windows;
+global using System.Windows.Controls;
+global using System.Windows.Media;
+global using System.Windows.Media.Imaging;
+global using System.IO;
+global using Dapper;
+global using Npgsql;
+global using ClinicApp.Parashchenko.WPF.Data;
+global using ClinicApp.Parashchenko.WPF.Models;
+global using ClinicApp.Parashchenko.WPF.Services;
+global using static ClinicApp.Parashchenko.WPF.Views.Ui;

@@ -1,0 +1,32 @@
+﻿<Window x:Class="ClinicApp.Parashchenko.WPF.Views.ConnectionTestWindowParashchenko"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ConnectionTestWindowParashchenko"
+        Height="240" Width="450"
+        WindowStartupLocation="CenterScreen"
+        Background="White">
+
+    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Margin="20">
+
+        <TextBlock Text="Проверка подключения к PostgreSQL"
+                   FontFamily="Montserrat" FontSize="18"
+                   Margin="0,0,0,25"
+                   HorizontalAlignment="Center"/>
+
+        <Button Content="Проверить подключение"
+                FontFamily="Montserrat" FontSize="16"
+                Padding="20,12"
+                Click="OnTestClick"
+                Background="#144E88"
+                Foreground="White"
+                BorderThickness="0"
+                Cursor="Hand"/>
+
+        <TextBlock x:Name="ResultText"
+                   FontFamily="Montserrat" FontSize="16"
+                   Margin="0,25,0,0"
+                   HorizontalAlignment="Center"
+                   TextWrapping="Wrap"
+                   TextAlignment="Center"/>
+    </StackPanel>
+</Window>
